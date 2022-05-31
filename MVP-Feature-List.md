@@ -19,11 +19,15 @@
 * Logged in users can edit and delete their own comments.
 * All users can view comments on articles.
 
-## 5. Likes
+## 5. Follows and Feed
+* Logged in users can follow other users
+* Logged in users feed will display articles written by users they follow
+
+## 6. Likes
 * Logged in users can like articles and comments.
 * Logged in users can remove their own likes from articles and comments.
 
-## 6. Production README
+## 7. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
@@ -33,6 +37,6 @@
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 7. Bonus Features
+## 8. Bonus Features
 * Game related tags based on topic/categories
 * Users can bookmark articles
