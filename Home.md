@@ -1,1 +1,1 @@
-## Welcome to the Moetaku wiki!
+# Welcome to the Moetaku wiki!
