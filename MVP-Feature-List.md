@@ -39,4 +39,4 @@
 
 ## 8. Bonus Features
 * Game related tags based on topic/categories
-* Bookmarks
+* Users can bookmark articles
