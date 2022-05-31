@@ -23,11 +23,7 @@
 * Logged in users can like articles and comments.
 * Logged in users can remove their own likes from articles and comments.
 
-## 6. Video game tags
-* Logged in users can add tags to their articles.
-* All users can click on tags to view a list of recent articles that contain that tag.
-
-## 7. Production README
+## 6. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
@@ -37,6 +33,6 @@
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 8. Bonus Features
+## 7. Bonus Features
 * Game related tags based on topic/categories
 * Users can bookmark articles
