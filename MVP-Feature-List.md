@@ -10,5 +10,7 @@
 ## 2. Hosting on Heroku
 
 ## 3. Moetaku Articles
-
+* Logged in users can post articles.
+* Logged in users can edit and delete their own articles.
+* All users can view most recent articles.
 ***
