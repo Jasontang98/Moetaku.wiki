@@ -3,3 +3,6 @@ Moetaku, a [Medium](https://medium.com/)/[Kotaku](https://kotaku.com/) clone, is
 
 ## [Feature List](https://github.com/Jasontang98/Moetaku/wiki/MVP-Feature-List)
 List of MVP Moetaku features.
+
+## [User Stories and Acceptance Criteria](https://github.com/Jasontang98/Moetaku/wiki/User-Stories)
+List of user stories for each feature and their respective acceptance criteria
