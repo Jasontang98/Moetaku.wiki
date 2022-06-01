@@ -14,7 +14,7 @@ column name| data type| details
 id| integer| not null, primary key
 title| string| not null
 body| string| not null
-users_id| integer| not null
+users_id| integer| not null, foreign key
 created_at| datetime| not null
 updated_at| datetime| not null
 * `users_id` references `users` table
@@ -23,8 +23,8 @@ updated_at| datetime| not null
 column name| data type| details
 ----------- | ----------- | ----------- 
 id| integer| not null, primary key
-article_id| integer| not null
-users_id| integer| not null
+article_id| integer| not null, foreign key
+users_id| integer| not null, foreign key
 body| string| not null
 created_at| datetime| not null
 updated_at| datetime| not null
@@ -35,8 +35,8 @@ updated_at| datetime| not null
 column name| data type| details
 ----------- | ----------- | ----------- 
 id| integer| not null, primary key
-article_id| integer| not null
-users_id| integer| not null
+article_id| integer| not null, foreign key
+users_id| integer| not null, foreign key
 * `users_id` references `users` table
 * `article_id` references `article` table
 
@@ -44,8 +44,8 @@ users_id| integer| not null
 column name| data type| details
 ----------- | ----------- | ----------- 
 id| integer| not null, primary key
-article_id| integer| not null
-users_id| integer| not null
+article_id| integer| not null, foreign key
+users_id| integer| not null, foreign key
 * `users_id` references `users` table
 * `article_id` references `article` table
 
