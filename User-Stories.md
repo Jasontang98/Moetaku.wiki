@@ -74,3 +74,8 @@
 as a logged in user add a story to my bookmark list
 
 as a logged in user remove a story to my bookmark list
+
+## Topics/categories
+as a log in user add one or more topics/categories to my article
+
+as a log in user remove one or more topics/categories to my article
