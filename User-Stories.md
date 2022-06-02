@@ -45,4 +45,10 @@
 ### Updating Articles
 * As a logged in user, I want to be able to edit my articles by clicking an Edit button associated with the article anywhere that article appears.
   * When I'm on the `/articles`, `/articles:id`, or `/users/:username/articles` pages:
-    * I can click "Edit" to 
+    * I can click "Edit" to make permanent changes to articles I have posted.
+      * So that I can fix any errors I make in my articles.
+### Deleting articles
+* As a logged in user, I want to be able to delete my articles by clicking a Delete button associated with the articles anywhere that article appears.
+  * When I'm on the `/articles`, `/articles:id`, or `/users/:username/articles` pages:
+    * I can click "Delete" to permanently delete a article I have posted.
+      * So that when I realize my article is fake news I can easily remove it.
