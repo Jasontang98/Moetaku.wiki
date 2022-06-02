@@ -52,3 +52,25 @@
   * When I'm on the `/articles`, `/articles:id`, or `/users/:username/articles` pages:
     * I can click "Delete" to permanently delete a article I have posted.
       * So that when I realize my article is fake news I can easily remove it.
+## Likes
+### Like articles
+
+### Like comments
+
+### Unlike articles
+
+### Unlike comments
+
+## Comments
+### View a comment
+
+### Write a comment
+
+### Update a comment
+
+### Delete a comment
+
+## Bookmarks
+as a logged in user add a story to my bookmark list
+
+as a logged in user remove a story to my bookmark list
