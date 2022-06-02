@@ -4,6 +4,8 @@ Moetaku, a [Medium](https://medium.com/)/[Kotaku](https://kotaku.com/) clone, is
 ## [Feature List](https://github.com/Jasontang98/Moetaku/wiki/MVP-Feature-List)
 List of MVP Moetaku features
 
+## [API Documentation](https://github.com/Jasontang98/Moetaku/wiki/API-Documentation)
+
 ## [Database Schema](https://github.com/Jasontang98/Moetaku/wiki/Database-Schema)
 Schema of the PostgresQL database
 
