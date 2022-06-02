@@ -42,5 +42,6 @@
   * When I'm on the `/articles/:id` page:
     * I can view the content of the article, as well as the associated comments and likes.
       * So that I can read and interact with others who have read the article and share my thoughts and opinions.
-
-      
+### Updating Articles
+* As a logged in user, I want to be able to edit my articles by clicking an Edit button associated with the article anywhere that article appears.
+  * 
