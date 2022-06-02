@@ -9,5 +9,7 @@ List of MVP Moetaku features
 ## [Database Schema](https://github.com/Jasontang98/Moetaku/wiki/Database-Schema)
 Schema of the PostgresQL database
 
+## [Front End Routes](https://github.com/Jasontang98/Moetaku/wiki/Front-End-Routes)
+
 ## [User Stories and Acceptance Criteria](https://github.com/Jasontang98/Moetaku/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
