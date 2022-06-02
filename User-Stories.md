@@ -31,15 +31,15 @@
 ## Articles
 ### Create Articles
 * As a logged in user, I want to be able to post new Articles.
-  * When I'm on the `/article` page:
+  * When I'm on the `/articles` page:
     * I can write and submit a new article.
       * Share my thoughts on games and gaming related subjects.
 ### Viewing Articles
-* As a logged in or logged out user, I want to be able to view a selection of articles by likes.
-  * When I'm on the `/article` page:
+* As a logged in or logged out user, I want to be able to view a selection of articles by most recent date.
+  * When I'm on the `/articles` page:
     * I can view the most liked posted article.
 * As a logged in or logged out user, I want to be able to view a specific articles and its associated comments and likes.
-  * When I'm on the `/article/:id` page:
+  * When I'm on the `/articles/:id` page:
     * I can view the content of the article, as well as the associated comments and likes.
       * So that I can read and interact with others who have read the article and share my thoughts and opinions.
 
