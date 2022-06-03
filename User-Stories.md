@@ -3,9 +3,9 @@
 * As an unregistered user, I want to be able to sign up for the website so I can log in as an authorized user of the website.
 
    Acceptance Criteria:
-   *There should be a form on the `/signup` page that allows me to enter a username, email, and password.
-   *The sign-up form should display any errors upon submission if any form validations fail.
-   *User should be logged into the website after completion of the sign-up form. 
+   * There should be a form on the `/signup` page that allows me to enter a username, email, and password.
+   * The sign-up form should display any errors upon submission if any form validations fail.
+   * User should be logged into the website after completion of the sign-up form. 
 
 ### Log in
 * As a registered user, I want to be able to log in to the website with my username so I can access the entire website's functionality.
