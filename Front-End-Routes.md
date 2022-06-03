@@ -23,8 +23,11 @@ This page displays a signup form.
 This page displays the websites articles ordered by chronological order.
 * `GET /articles`
 * `POST /articles/:id`
-* `PUT /articles/:id`
+* `PUT /articles/:id/edit`
 * `DELETE /articles/:id`
+* `POST /articles/:id/comments`
+* `PUT /articles/:id/comments`
+* `Delete /articles/:id/comments`
 
 ## `/articles/:id/comments`
 This page displays the article and a list of comments will appear
