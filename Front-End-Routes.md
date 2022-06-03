@@ -16,11 +16,21 @@ This page displays a signup form.
 ## `/`
 This page displays a login and signup button along with some recent articles. 
 
-
 ## `/articles`
-This page displays the 
-Logged in users can edit or delete articles that belong to them. Also, they can comment on and like articles that do not belong to them.
-* `GET /`
+This page displays the websites articles ordered by chronological order.
+* `GET /articles`
 * `POST /articles/:id`
-* `DELETE /articles/:id`
 * `PUT /articles/:id`
+* `DELETE /articles/:id`
+
+## `/comments`
+* `GET /comments`
+* `POST /comments/:id`
+* `PUT /comments/:id`
+* `DELETE /comments/:id`
+
+## `/tags`
+* `GET /tags/:tagname`
+
+## `/bookmarks`
+* `GET /bookmarks`
