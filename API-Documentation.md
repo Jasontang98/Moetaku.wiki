@@ -11,6 +11,5 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Likes
 * A logged in user can like or unlike a article with visible confirmation without causing a refresh/redirect.
 
-  * POST `/api/articles/like`
-  * POST `/api/comments/like`
-  * DELETE `/api/likes/:id`
+  * POST `/api/articles/:id/like`
+  * DELETE `/api/articles/:id/like`
