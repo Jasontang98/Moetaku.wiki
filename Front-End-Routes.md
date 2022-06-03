@@ -1,7 +1,9 @@
 ## Nav Bar
 A navbar is displayed across all pages of the app, and contains links to:
+* `GET /`
 * `GET /login`
 * `GET /signup`
+* `GET /articles`
 
 ## `/login`
 This page displays a login form.
@@ -14,7 +16,8 @@ This page displays a signup form.
 * `POST /signup`
 
 ## `/`
-This page displays a login and signup button along with some recent articles. 
+This page displays a login and signup button along with some recent articles.
+* GET `/`
 
 ## `/articles`
 This page displays the websites articles ordered by chronological order.
@@ -30,8 +33,14 @@ This page displays the article and a list of comments will appear
 * `PUT /comments/:id`
 * `DELETE /comments/:id`
 
-## `/tags`
+## `/articles/:id/likes`
+This page displays the article and a list of comments will appear
+* `GET /articles`
+* `POST /articles/:id/like`
+* `PUT /articles/:id/like`
+* `DELETE /articles/:id/like`
 
+## `/tags`
 * `GET /tags/:tagname`
 
 ## `/bookmarks`
