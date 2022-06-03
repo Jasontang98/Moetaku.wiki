@@ -5,6 +5,10 @@ A navbar is displayed across all pages of the app, and contains links to:
 * `GET /signup`
 * `GET /articles`
 
+## `/`
+This page displays a login and signup button along with some recent articles.
+* GET `/`
+
 ## `/login`
 This page displays a login form.
 * `GET /login`
@@ -14,10 +18,6 @@ This page displays a login form.
 This page displays a signup form.
 * `GET /signup`
 * `POST /signup`
-
-## `/`
-This page displays a login and signup button along with some recent articles.
-* GET `/`
 
 ## `/articles`
 This page displays the websites articles ordered by chronological order.
