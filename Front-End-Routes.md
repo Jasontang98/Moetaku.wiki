@@ -24,6 +24,7 @@ This page displays the websites articles ordered by chronological order.
 * `DELETE /articles/:id`
 
 ## `/comments`
+
 * `GET /comments`
 * `POST /comments/:id`
 * `PUT /comments/:id`
