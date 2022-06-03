@@ -50,7 +50,7 @@
 
 ## Tags
 ### Add/Remove
-*As a logged in user, I want to be able to add and remove different tags to articles I've written so they can be grouped into different categories and more accessible on the website.
+* As a logged in user, I want to be able to add and remove different tags to articles I've written so they can be grouped into different categories and more accessible on the website.
 
 ## Bookmarks
 ### Add/Remove
