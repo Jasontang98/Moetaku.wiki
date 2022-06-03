@@ -1,81 +1,57 @@
 ## Users
 ### Sign Up
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the sign-up form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill forms I entered valid data into.
+* As an unregistered user, I want to be able to sign up for the website so I can log in as an authorized user of the website.
+
 ### Log in
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the `/login` page:
-    * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
-      * So that I can seamlessly access the site's functionality
-    * When I enter invalid data on the log-up form:
-      * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-      * So that I can try again without needing to refill forms I entered valid data into.
+* As a registered user, I want to be able to log in to the website with my username so I can access the entire website's functionality.
+
 ### Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
-    * I can click on a Demo User button to log me in and allow me access as a normal user.
-      * So that I can test the site's features and functionality without needing to stop and enter credentials.
-###  Log Out
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-  * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent articles.
-      * So that I can easily log out to keep my information secure.
+* As an unregistered user, I want to be able to log in as a guest so I can access the entire website's functionality.
+
+### Log out
+* As a logged in user, I want to be able to log out on any page of the site so I can keep my information secure.
 
 ## Articles
-### Create Articles
-* As a logged in user, I want to be able to post new Articles.
-  * When I'm on the `/articles` page:
-    * I can write and submit a new article.
-      * Share my thoughts on games and gaming related subjects.
-### Viewing Articles
-* As a logged in or logged out user, I want to be able to view a selection of articles by most recent date.
-  * When I'm on the `/articles` page:
-    * I can view the most liked posted article.
-* As a logged in or logged out user, I want to be able to view a specific articles and its associated comments and likes.
-  * When I'm on the `/articles/:id` page:
-    * I can view the content of the article, as well as the associated comments and likes.
-      * So that I can read and interact with others who have read the article and share my thoughts and opinions.
-### Updating Articles
-* As a logged in user, I want to be able to edit my articles by clicking an Edit button associated with the article anywhere that article appears.
-  * When I'm on the `/articles`, `/articles:id`, or `/users/:username/articles` pages:
-    * I can click "Edit" to make permanent changes to articles I have posted.
-      * So that I can fix any errors I make in my articles.
-### Deleting articles
-* As a logged in user, I want to be able to delete my articles by clicking a Delete button associated with the articles anywhere that article appears.
-  * When I'm on the `/articles`, `/articles:id`, or `/users/:username/articles` pages:
-    * I can click "Delete" to permanently delete a article I have posted.
-      * So that when I realize my article is fake news I can easily remove it.
-## Likes
-### Like articles
+### Create
+* As a logged in user, I want to be able to write and submit a new article so I can share my ideas on specific gaming related topics.
 
-### Like comments
+### View
+* As a logged in or logged out user, I want to be able to view a list of articles so I can easily browse the most recent activity on the website.
+* As a logged in user, I want to be able to view a list of articles from users I've followed so I can easily browse a curated feed of articles.
 
-### Unlike articles
+### Edit
+* As a logged in user, I want to be able to edit any articles I've written so I can make permanent changes to the article anywhere it appears.
 
-### Unlike comments
+### Delete
+* As a logged in user, I want to be able to delete any articles I've written so I can permanently remove them from the website.
 
 ## Comments
-### View a comment
+### Create
+* As a logged in user, I want to be able to write and submit comments on a specific article so I can share my opinion.
 
-### Write a comment
+### View
+* As a logged in or logged out user, I want to be able to view all associated comments on a specific article so I can browse user feedback.
 
-### Update a comment
+### Edit
+* As a logged in user, I want to be able to edit any comments I've written so I can make permanent changes to the comment  regarding the specific article.
 
-### Delete a comment
+### Delete
+* As a logged in user, I want to be able to delete any comments I've written so I can permanently remove them from the website.
+
+## Likes
+### View
+* As a logged in or logged out user, I want to be able to see how many likes an article has so I can be informed of how an article is rated.
+* As a logged in or logged out user, I want to be able to see how many likes a comment has so I can be informed of how a comment is rated.
+
+### Add/Remove
+* As a logged in user, I want to be able to add and remove a like on a specific article so I can signal approval.
+* As a logged in user, I want to be able to add and remove a like on a specific comment so I can signal approval.
+
+
+## Tags
+### Add/Remove
+*As a logged in user, I want to be able to add and remove different tags to articles I've written so they can be grouped into different categories and more accessible on the website.
 
 ## Bookmarks
-as a logged in user add a story to my bookmark list
-
-as a logged in user remove a story to my bookmark list
-
-## Topics/categories
-as a log in user add one or more topics/categories to my article
-
-as a log in user remove one or more topics/categories to my article
+### Add/Remove
+* As a logged in user, I want to be able to add or remove articles to a bookmarked list so I can easily refer back to specific articles or ones I haven't finished reading.
