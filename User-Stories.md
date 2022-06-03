@@ -35,7 +35,9 @@
 
    Acceptance Criteria:
    * There should be a `Create` button on the nav bar whenever the user is logged in.
-   * There should be a form 
+   * There should be a form that allows a user to enter a title and a body.
+   * The form should display any errors upon submission if any form validations fail.
+   * The user should be redirected to the specific article page upon submission.
 
 ### View
 * As a logged in or logged out user, I want to be able to view a list of articles so I can easily browse the most recent activity on the website.
