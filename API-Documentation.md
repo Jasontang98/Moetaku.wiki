@@ -3,12 +3,14 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Comments
 * A logged in user can create, edit or delete one of their own comments without causing a refresh/redirect.
+
   * POST `/api/articles/comment`
   * PUT/PATCH `/api/comments/:id`
   * DELETE `/api/comments/:id`
 
 ## Likes
-* A logged in user may delete one of their own comments, removing it from the list of comments without causing a refresh/redirect.
+* A logged in user can like or unlike a article with visible confirmation without causing a refresh/redirect.
+
   * POST `/api/articles/like`
   * POST `/api/comments/like`
   * DELETE `/api/likes/:id`
