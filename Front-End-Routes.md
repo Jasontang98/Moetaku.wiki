@@ -23,14 +23,15 @@ This page displays the websites articles ordered by chronological order.
 * `PUT /articles/:id`
 * `DELETE /articles/:id`
 
-## `/comments`
-
+## `/articles/:id/comments`
+This page displays the article and a list of comments will appear
 * `GET /comments`
 * `POST /comments/:id`
 * `PUT /comments/:id`
 * `DELETE /comments/:id`
 
 ## `/tags`
+
 * `GET /tags/:tagname`
 
 ## `/bookmarks`
