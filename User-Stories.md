@@ -1,4 +1,4 @@
-## Users
+# Users
 ### Sign Up
 * As an unregistered user, I want to be able to sign up for the website so I can log in as an authorized user of the website.
 
@@ -29,7 +29,7 @@
    * There should be a `Logout` button on the nav bar whenever the user is logged in. 
    * The user should be redirected to the home page upon logout.
 
-## Articles
+# Articles
 ### Create
 * As a logged in user, I want to be able to write and submit a new article so I can share my ideas on specific gaming related topics.
 
@@ -63,7 +63,7 @@
    * There should be a `Delete` button when logged in and viewing an article written by the user.
    * The user should be redirected to the home page upon form submission.
 
-## Comments
+# Comments
 ### Create
 * As a logged in user, I want to be able to write and submit comments on a specific article so I can share my opinion.
 
@@ -95,7 +95,7 @@
    * The user should be redirected to the article page upon form submission.
 
 
-## Likes
+# Likes
 ### View
 * As a logged in or logged out user, I want to be able to see how many likes an article has so I can be informed of how an article is rated.
 * As a logged in or logged out user, I want to be able to see how many likes a comment has so I can be informed of how a comment is rated.
@@ -115,7 +115,7 @@
    * The user should not be redirected when the like is submitted.
 
 
-## Tags
+# Tags
 ### View
 * As a logged in or logged out user, I want to see article tags so I can quickly know what topic the article is about.
 
@@ -127,9 +127,9 @@ articles containing that `Tag`.
 * As a logged in user, I want to be able to add and remove different tags to articles I've written so they can be grouped into different categories and more accessible on the website.
 
    Acceptance Criteria:
-   * A logged in user can add `Tags` when creating or editing an article.
+   * A logged in user can add and remove `Tags` when creating or editing an article.
 
-## Bookmarks
+# Bookmarks
 ### View
 * As a logged in user, I want to access all my bookmarks so I can quickly access saved articles.
 
@@ -141,3 +141,5 @@ articles containing that `Tag`.
 
    Acceptance Criteria:
    * A logged in user can `Add Bookmark` when viewing a specific article.
+   * A logged in user can `Remove Bookmark` when viewing a bookmarked article.
+
