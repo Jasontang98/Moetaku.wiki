@@ -1,4 +1,4 @@
-## `users`
+## `Users`
 column name| data type| details
 ----------- | ----------- | ----------- 
 id| integer| not null, primary key
@@ -8,7 +8,7 @@ email| string| not null, unique
 created_at| datetime| not null
 updated_at| datetime| not null
 
-## `articles`
+## `Articles`
 column name| data type| details
 ----------- | ----------- | ----------- 
 id| integer| not null, primary key
@@ -19,7 +19,7 @@ created_at| datetime| not null
 updated_at| datetime| not null
 * `users_id` references `users` table
 
-## `comments`
+## `Comments`
 column name| data type| details
 ----------- | ----------- | ----------- 
 id| integer| not null, primary key
@@ -31,7 +31,7 @@ updated_at| datetime| not null
 * `article_id` references `article` table
 * `users_id` references `users` table
 
-## `likes`
+## `Likes`
 column name| data type| details
 ----------- | ----------- | ----------- 
 id| integer| not null, primary key
@@ -40,7 +40,7 @@ users_id| integer| not null, foreign key
 * `article_id` references `article` table
 * `users_id` references `users` table
 
-## `bookmarks`
+## `Bookmarks`
 column name| data type| details
 ----------- | ----------- | ----------- 
 id| integer| not null, primary key
