@@ -23,29 +23,30 @@ updated_at| datetime| not null
 column name| data type| details
 ----------- | ----------- | ----------- 
 id| integer| not null, primary key
+body| text| not null
 article_id| integer| not null, foreign key
-users_id| integer| not null, foreign key
-body| string| not null
+user_id| integer| not null, foreign key
+
 created_at| datetime| not null
 updated_at| datetime| not null
 * `article_id` references `article` table
-* `users_id` references `users` table
+* `user_id` references `users` table
 
 ## `Likes`
 column name| data type| details
 ----------- | ----------- | ----------- 
 id| integer| not null, primary key
 article_id| integer| not null, foreign key
-users_id| integer| not null, foreign key
+user_id| integer| not null, foreign key
 * `article_id` references `article` table
-* `users_id` references `users` table
+* `user_id` references `users` table
 
 ## `Bookmarks`
 column name| data type| details
 ----------- | ----------- | ----------- 
 id| integer| not null, primary key
 article_id| integer| not null, foreign key
-users_id| integer| not null, foreign key
+user_id| integer| not null, foreign key
 * `article_id` references `article` table
-* `users_id` references `users` table
+* `user_id` references `users` table
 
