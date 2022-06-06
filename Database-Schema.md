@@ -3,7 +3,7 @@ column name| data type| details
 ----------- | ----------- | ----------- 
 id| integer| not null, primary key
 username| string| not null, unique
-hashedPassword| string| not null
+hashedPassword| binary| not null
 email| string| not null, unique
 created_at| datetime| not null
 updated_at| datetime| not null
