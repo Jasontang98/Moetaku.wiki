@@ -17,7 +17,7 @@ body| text| not null
 users_id| integer| not null, foreign key
 created_at| datetime| not null
 updated_at| datetime| not null
-* `users_id` references `users` table
+* `user_id` references `users` table
 
 ## `Comments`
 column name| data type| details
