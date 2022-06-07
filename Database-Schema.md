@@ -28,7 +28,6 @@ id| integer| not null, primary key
 body| text| not null
 article_id| integer| not null, foreign key
 user_id| integer| not null, foreign key
-
 created_at| datetime| not null
 updated_at| datetime| not null
 * `article_id` references `article` table
